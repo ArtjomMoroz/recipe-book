@@ -1,5 +1,5 @@
 # Recipe Book
 
-Status: no recipes yet
+Status: collecting recipes
 
 ## Recipes
