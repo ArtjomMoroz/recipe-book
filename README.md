@@ -1,5 +1,7 @@
 # Recipe Book
 
-Status: collecting recipes
+Status: 1 recipe
 
 ## Recipes
+
+- [Lasagne](recipes/lasagne.md)
